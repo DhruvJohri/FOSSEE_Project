@@ -2,6 +2,10 @@
 
 This project provides a shared Django REST API that powers both a React web dashboard and a PyQt5 desktop application for uploading and analyzing chemical equipment CSV datasets.
 
+# Video Links
+Part 1- https://www.loom.com/share/388e5c8b89b44158805f1b4339943733
+Part 2- https://www.loom.com/share/04f7d7bfa8eb4b34a489d828e7a94ec9
+
 ## Features
 - CSV upload from web and desktop clients
 - Summary statistics (count, averages, type distribution)
